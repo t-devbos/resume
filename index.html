@@ -30,10 +30,14 @@ ul{padding-left:1.1rem}
 <body>
 <main>
 <header>
-<h1>Thomas Bos</h1>
-<img src="photo.png" alt="Portrait of Thomas Bos" width="160" height="160" style="display:block:margin:1rem 0">  
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem">
+<img src="photo.png" alt="Portrait of Thomas Bos" style="width:clamp(96px,28vw,160px);height:auto">
+<div style="flex:1 1 12rem">
+<h1 style="font-size:clamp(2.5rem,11vw,4rem)">Thomas Bos</h1>
 <p class="tag">A not-so-random forest</p>
 <p>Data Analyst in Breda, the Netherlands</p>
+</div>
+</div>
 <p><a href="https://www.linkedin.com/in/t-devbos">linkedin.com/in/t-devbos</a></p>
 </header>
 
